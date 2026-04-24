@@ -1,6 +1,6 @@
 # Hi there, I'm Mayank Rai 👋
 
-### AI Systems Engineer | Full Stack Engineer | Backend-Focused Developer
+### AI Systems Engineer
 
 Building scalable applications, AI-powered systems, ESG platforms, and enterprise-grade backend solutions.
 
